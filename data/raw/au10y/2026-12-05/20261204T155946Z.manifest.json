@@ -1,0 +1,9 @@
+{
+  "source": "au10y",
+  "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+  "run_id": "20261204T155946Z",
+  "fetched_at_utc": "2026-12-04T15:59:46Z",
+  "bytes": 202880,
+  "sha256": "0b920a35eb9edb11da85193e3d128971e18067e641d42f663ab8acb4a82b9da4",
+  "path": "data/raw/au10y/2026-12-05/20261204T155946Z.csv"
+}
