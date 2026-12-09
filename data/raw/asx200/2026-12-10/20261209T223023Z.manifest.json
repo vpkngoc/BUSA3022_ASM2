@@ -1,0 +1,13 @@
+{
+  "source": "asx200",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EAXJO?range=1mo&interval=1d",
+  "params": {
+    "range": "1mo",
+    "interval": "1d"
+  },
+  "run_id": "20261209T223023Z",
+  "fetched_at_utc": "2026-12-09T22:30:23Z",
+  "bytes": 3327,
+  "sha256": "a24b64b039cc5b8783d3935f2feb2cd3429c8bddad3c24e6cbce4c303607e779",
+  "path": "data/raw/asx200/2026-12-10/20261209T223023Z.json"
+}
