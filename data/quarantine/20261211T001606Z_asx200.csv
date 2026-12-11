@@ -1,0 +1,2 @@
+epoch_s,observed_at_utc,trade_date_syd,local_time_syd,close,volume,reason
+1796857200,2026-12-09T23:00:00Z,2026-12-10,10:00,,,DQ01: no closing value
