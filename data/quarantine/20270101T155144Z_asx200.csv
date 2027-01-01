@@ -1,0 +1,2 @@
+epoch_s,observed_at_utc,trade_date_syd,local_time_syd,close,volume,reason
+1798687035,2026-12-31T03:17:15Z,2026-12-31,14:17,8994.5,0,DQ02: second bar for 2026-12-31 stamped 14:17 (live/partial bar)
